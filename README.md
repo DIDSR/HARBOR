@@ -9,7 +9,8 @@ and is designed to help sponsors improve the quality and completeness of premark
 > maintained for internal development and exploratory purposes. They are **not** the 
 > finalized RSTk deliverables intended for integration into the HARBOR platform. 
 > Official RSTk releases will be communicated separately through the FDA's HARBOR team.
-
+---
+![HARBOR RSTKs](HARBOR_RSTKs.png)
 ---
 
 ## 📦 Deliverables
