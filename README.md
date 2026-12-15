@@ -72,7 +72,7 @@ For every RSTk, there are three core deliverables:
 
 ---
 
-## 📬 Contact
+## 📬 Disclaimer
 The information provided in this repository reflects the views of the author(s) and do not necessarily represent the official position of the U.S. Food and Drug Administration (FDA), the Department of Health and Human Services (HHS), or the U.S. Government. Mention of trade names, commercial products or tools, or organizations does not imply endorsement by the U.S. Government. 
 
 
