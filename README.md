@@ -18,7 +18,7 @@ For every RSTk, there are three core deliverables:
 
 ## 🗂️ RSTks by Phase
 
-### 🔵 Phase 1
+### 🟢 Phase 1
 
 | RSTk | Platform Name | Repository | Description |
 |------|---------------|------------|-------------|
@@ -28,7 +28,7 @@ For every RSTk, there are three core deliverables:
 
 ---
 
-### 🟡 Phase 2
+### 🔵 Phase 2
 
 | RSTk | Platform Name | Repository | Description |
 |------|---------------|------------|-------------|
@@ -40,7 +40,7 @@ For every RSTk, there are three core deliverables:
 
 ---
 
-### 🟢 Phase 3
+### 🟡 Phase 3
 
 | RSTk | Platform Name | Repository | Description |
 |------|---------------|------------|-------------|
