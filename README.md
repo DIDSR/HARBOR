@@ -15,7 +15,7 @@ and is designed to help sponsors improve the quality and completeness of premark
 ## 📦 Deliverables
 
 For every RSTk, there are three core deliverables:
-1. **Developer Guide** — Documentation detailing features, inputs, outputs, and integration requirements.
+1. **Developer Guide** — Documentation detailing features, inputs, outputs, and requirements.
 2. **Codebase** — A tested, containerized codebase with all dependencies for reproducible deployment.
 3. **Consultation** — Scheduled sessions with our program manager or technical lead for more information on HARBOR RSTKs.
 
