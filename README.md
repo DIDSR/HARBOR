@@ -12,7 +12,7 @@ and is designed to help sponsors improve the quality and completeness of premark
 For every RSTk, there are three core deliverables:
 1. **Developer Guide** — Documentation detailing features, inputs, outputs, and integration requirements.
 2. **Codebase** — A tested, containerized codebase with all dependencies for reproducible deployment.
-3. **Scientific Lead Consultation** — Scheduled sessions with an FDA scientific lead to validate HARBOR integration.
+3. **Technical Lead Consultation** — Scheduled sessions with an FDA technical lead for more information on HARBOR RSTKs.
 
 ---
 
