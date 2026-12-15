@@ -5,6 +5,11 @@ support of the HARBOR program, a collaboration with ARPA-H aimed at advancing AI
 medical device development. Each toolkit addresses cutting-edge regulatory science challenges 
 and is designed to help sponsors improve the quality and completeness of premarket submissions.
 
+> ⚠️ **Important:** The repositories linked below are **early-stage research prototypes** 
+> maintained for internal development and exploratory purposes. They are **not** the 
+> finalized RSTk deliverables intended for integration into the HARBOR platform. 
+> Official RSTk releases will be communicated separately through the FDA's HARBOR team.
+
 ---
 
 ## 📦 Deliverables
@@ -17,6 +22,10 @@ For every RSTk, there are three core deliverables:
 ---
 
 ## 🗂️ RSTks by Phase
+
+> 🔬 All linked repositories represent **research prototypes** and are subject to significant 
+> change. They should not be used as final deliverables or integrated into the HARBOR platform 
+> without explicit coordination with the FDA scientific lead.
 
 ### 🟢 Phase 1
 
