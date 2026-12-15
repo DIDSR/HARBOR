@@ -31,7 +31,7 @@ For every RSTk, there are three core deliverables:
 ### 🟢 Phase 1
 
 | RSTk |Repository | Description |
-|----------|------------|-------------|
+|------------|------------|-------------|
 | **DCard-q** | [histoart](https://github.com/DIDSR/histoart) · [mammoqc](https://github.com/DIDSR/mammoqc) | Detects image artifacts in mammography and WSIs, scoring datasets on quality to flag samples unsuitable for AI development. |
 | **DCard-d** | [m3c](https://github.com/DIDSR/m3c) | Assesses completeness, coverage, and consistency of image datasets submitted by a single HARBOR data provider at ingest time. |
 | **DRep-b** | [dart](https://github.com/DIDSR/dart) | Measures metadata distributional similarity between datasets to flag representativeness gaps across subgroups. |
