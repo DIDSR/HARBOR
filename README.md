@@ -76,4 +76,4 @@ For every RSTk, there are three core deliverables:
 ## 📬 Contact
 
 For questions regarding individual RSTks, please contact the relevant FDA scientific lead **[seyed.kahaki@fda.hhs.gov](mailto:seyed.kahaki@fda.hhs.gov)**.  
-For general program inquiries, reach out to the HARBOR team (Jason.Granstedt@fda.hhs.gov, aldo.badano@fda.hhs.gov, seyed.kahaki@fda.hhs.gov).
+For general program inquiries, reach out to the HARBOR team (Program Manager: Jason.Granstedt@fda.hhs.gov, Manager Lead: aldo.badano@fda.hhs.gov, Technical Lead: seyed.kahaki@fda.hhs.gov).
