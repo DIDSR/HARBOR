@@ -33,8 +33,8 @@ For every RSTk, there are three core deliverables:
 | RSTk |Repository | Description |
 |------------|------------|-----------|
 | **DCard-q** &nbsp;&nbsp;&nbsp;&nbsp; | [histoart](https://github.com/DIDSR/histoart) · [mammoqc](https://github.com/DIDSR/mammoqc) | Detects image artifacts in mammography and WSIs, scoring datasets on quality to flag samples unsuitable for AI development. |
-| **DCard-d** | [m3c](https://github.com/DIDSR/m3c) | Assesses completeness, coverage, and consistency of image datasets submitted by a single HARBOR data provider at ingest time. |
-| **DRep-b** | [dart](https://github.com/DIDSR/dart) | Measures metadata distributional similarity between datasets to flag representativeness gaps across subgroups. |
+| **DCard-d** | [M3C](https://github.com/DIDSR/m3c) | Assesses completeness, coverage, and consistency of image datasets submitted by a single HARBOR data provider at ingest time. |
+| **DRep-b** | [DART](https://github.com/DIDSR/dart) | Measures metadata distributional similarity between datasets to flag representativeness gaps across subgroups. |
 
 ---
 
@@ -44,9 +44,9 @@ For every RSTk, there are three core deliverables:
 |------|------------|-------------|
 | **COMPASS** | *(coming soon)* | Recommends appropriate data characteristics and testing protocols for medical device submissions based on product codes and IFU. |
 | **MIC-MET Tree** | [MIC_MET_Tree](https://github.com/DIDSR/MIC_MET_Tree) | Decision tree guiding AI/ML developers in selecting appropriate performance metrics and endpoints for medical imaging classification tasks. |
-| **DCard-c** | [datacard](https://github.com/DIDSR/datacard) | Provides structured reports of dataset and cohort characteristics that enable stakeholders to assemble, assess, and validate data for AI development. |
-| **SynAPSE** | [histogen](https://github.com/DIDSR/histogen) · ShapeGen *(TBD)* | Generates synthetic medical images (pediatric brain CT and WSI) to augment scarce or underrepresented real-world training datasets. |
-| **DPath** | [datapath](https://github.com/DIDSR/datapath) | Preprocesses WSIs via normalization, registration, and patch extraction to produce AI-ready pathology datasets for model development. |
+| **DCard-c** | [DataCard](https://github.com/DIDSR/datacard) | Provides structured reports of dataset and cohort characteristics that enable stakeholders to assemble, assess, and validate data for AI development. |
+| **SynAPSE** | [HistoGen](https://github.com/DIDSR/histogen) · ShapeGen *(TBD)* | Generates synthetic medical images (pediatric brain CT and WSI) to augment scarce or underrepresented real-world training datasets. |
+| **DPath** | [DataPath](https://github.com/DIDSR/datapath) | Preprocesses WSIs via normalization, registration, and patch extraction to produce AI-ready pathology datasets for model development. |
 
 ---
 
@@ -54,7 +54,7 @@ For every RSTk, there are three core deliverables:
 
 | RSTk | Repository | Description |
 |------|------------|-------------|
-| **ValidPath** | [validpath](https://github.com/DIDSR/validpath) | Evaluates ML model performance, computing ROC, AUC, and standard binary metrics with confidence intervals for pathology AI validation. |
+| **ValidPath** | [ValidPath](https://github.com/DIDSR/validpath) | Evaluates ML model performance, computing ROC, AUC, and standard binary metrics with confidence intervals for pathology AI validation. |
 | **iMRMC** | [iMRMC](https://github.com/DIDSR/iMRMC) | Statistical tool for analyzing MRMC reader studies, estimating performance, uncertainty, and statistical power for AI/ML devices. |
 | **DRep-r** | *(in progress)* | Analyzes AI training data using optimal transport to identify subgroups at risk of biased performance before model deployment. |
 | **DRep-g** | [DRAGen](https://github.com/DIDSR/DRAGen) | Assesses AI model generalizability by generating virtual interpolated samples to reveal decision-space biases. |
