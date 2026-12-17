@@ -85,7 +85,6 @@ The information provided in this repository reflects the views of the author(s) 
 
 ## 📬 Contact
 
-For questions regarding individual RSTks, please contact the relevant FDA scientific lead **[seyed.kahaki@fda.hhs.gov](mailto:seyed.kahaki@fda.hhs.gov)**.  
-For general program inquiries, reach out to the HARBOR team (Program Manager: Jason.Granstedt@fda.hhs.gov, Manager Lead: aldo.badano@fda.hhs.gov, Technical Lead: seyed.kahaki@fda.hhs.gov).
+For questions regarding individual RSTks or general program inquiries, reach out to the HARBOR team (Program Manager: Jason.Granstedt@fda.hhs.gov, Manager Lead: aldo.badano@fda.hhs.gov, Technical Lead: seyed.kahaki@fda.hhs.gov).
 
 
